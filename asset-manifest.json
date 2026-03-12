@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/static/css/main.52875229.css",
-    "main.js": "/static/js/main.54325216.js",
-    "static/js/453.acee1ff2.chunk.js": "/static/js/453.acee1ff2.chunk.js",
-    "index.html": "/index.html",
-    "main.52875229.css.map": "/static/css/main.52875229.css.map",
-    "main.54325216.js.map": "/static/js/main.54325216.js.map",
-    "453.acee1ff2.chunk.js.map": "/static/js/453.acee1ff2.chunk.js.map"
+    "main.css": "/react-user-management-app/static/css/main.52875229.css",
+    "main.js": "/react-user-management-app/static/js/main.811d7a65.js",
+    "static/js/453.acee1ff2.chunk.js": "/react-user-management-app/static/js/453.acee1ff2.chunk.js",
+    "index.html": "/react-user-management-app/index.html",
+    "main.52875229.css.map": "/react-user-management-app/static/css/main.52875229.css.map",
+    "main.811d7a65.js.map": "/react-user-management-app/static/js/main.811d7a65.js.map",
+    "453.acee1ff2.chunk.js.map": "/react-user-management-app/static/js/453.acee1ff2.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.52875229.css",
-    "static/js/main.54325216.js"
+    "static/js/main.811d7a65.js"
   ]
 }
